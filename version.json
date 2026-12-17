@@ -1,9 +1,9 @@
 {
-  "version": "1.0.2",
-  "released_at": "2026-11-21T20:09:41Z",
+  "version": "1.0.3",
+  "released_at": "2026-12-17T17:03:04Z",
   "grace_days": 3,
-  "apk_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-android-updates/releases/download/v1.0.2/StarChat-Android.apk",
+  "apk_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-android-updates/releases/download/v1.0.3/StarChat-Android.apk",
   "apk_name": "StarChat-Android.apk",
-  "sha256": "8ca8c394396733115dfc54b17f57ea6166f157590d8aceb28ad641deee6f8b60",
-  "changelog": "إصلاح مهم لقارئ الشاشة (TalkBack): واجهة النظام الأصلية بالكامل - تنقل بالسحب، نقرة مزدوجة، إعلانات صوتية لكل رسالة وحالة. إضافة خيار الانتقال إلى الرسالة الأصلية. باقي الميزات كما هي: الإرفاق، التحديث التلقائي الإجباري."
+  "sha256": "caba81bdb1c4f09de70d053ddc361d5cb5772adadccb96a1a5692e3c5610d33e",
+  "changelog": "Fix: voice message upload failed with HTTP 400 (InvalidMimeType). The voice-messages bucket accepts audio MIME types only; the Android app sent application/octet-stream for .m4a recordings. Recordings are now uploaded as audio/mp4, matching the media. Windows uploads (audio/ogg) were already correct and are unchanged."
 }
